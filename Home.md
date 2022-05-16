@@ -40,3 +40,5 @@
 ## compareData : 지난번에 작성한 가계부 기록과 현재의 가계부 기록을 비교하여 금액을 얼마나 사용하였는지 알려주는 함수 
 <img width="818" alt="compareData" src="https://user-images.githubusercontent.com/75024473/167424174-6d1d3e98-9d2f-4383-9689-ca2332a98d91.png">
 
+## printPhrase : 가계부를 작성한 후에 간단한 응원글이나 문구 표시하는 함수
+![image](https://user-images.githubusercontent.com/75024473/168552682-6ccd8228-8d1b-439c-a0a4-5b119af2b3d6.png)
